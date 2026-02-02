@@ -133,16 +133,13 @@ class TeamsFileSender:
 
 if __name__ == "__main__":
     # Configurar el webhook
-    WEBHOOK_URL = "https://defaultc4a8886bf140478bac47249555c30a.fd.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/358dbf0af23a4fcf87064215d6f9f07a/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=CnjE4jMov4lXySL2VOdLjzuCpSUxeVSegvlw91yz6KI"
+    WEBHOOK_URL = "https://defaultc4a8886bf140478bac47249555c30a.fd.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/6a1d08217fc34e25981fa8eec25cc187/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=YF891dM6aakQAPHVmz1hegLLEpDTNfUujxM25de6L_A"
     
     sender = TeamsFileSender(WEBHOOK_URL)
     
     archivos_a_enviar = [
         'Message/instrucciones_wave_planningSD.txt',
         'Message/mensaje_dos_SD.txt',
-        'Message/mensaje_Skus_En_Proceso_Reabasto_SD.txt',
-        'Message/mensaje_Skus_Necesitan_Reabasto_SD.txt',
-        'Message/mensaje_Skus_SinStock_SD.txt',  
     ]
     
     exitosos, fallidos, detalles = sender.enviar_multiples_archivos(archivos_a_enviar)

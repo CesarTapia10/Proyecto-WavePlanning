@@ -325,7 +325,7 @@ def procesar_y_enviar_dos_desde_csv(csv_path, webhook_url, delay_entre_grupos=3)
 
 if __name__ == "__main__":
     # Configuración
-    WEBHOOK_URL = "https://defaultc4a8886bf140478bac47249555c30a.fd.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/358dbf0af23a4fcf87064215d6f9f07a/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=CnjE4jMov4lXySL2VOdLjzuCpSUxeVSegvlw91yz6KI"
+    WEBHOOK_URL = "https://defaultc4a8886bf140478bac47249555c30a.fd.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/7e3b02d1753c405fb5d2a9b3a8bbe521/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=lbnXaPeUifahZ59D_Ix2TW_iO4aGhrX9_Uq-ZgVlhS4"
     
     # Ruta al CSV con los DOs priorizados
     CSV_PATH = 'Data/todos_dos_ranking.csv'  # O el que uses

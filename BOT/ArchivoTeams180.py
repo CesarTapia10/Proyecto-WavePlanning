@@ -133,7 +133,7 @@ class TeamsFileSender:
 
 if __name__ == "__main__":
     # Configurar el webhook
-    WEBHOOK_URL = "https://defaultc4a8886bf140478bac47249555c30a.fd.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/358dbf0af23a4fcf87064215d6f9f07a/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=CnjE4jMov4lXySL2VOdLjzuCpSUxeVSegvlw91yz6KI"
+    WEBHOOK_URL = "https://defaultc4a8886bf140478bac47249555c30a.fd.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/c93d51c223024d4abea6c227e0a6333b/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=BuTKyjTMNA7DFPe6q1KM-bXYBfr7Or1BBfAHdCW-eWk"
     sender = TeamsFileSender(WEBHOOK_URL)
     
     archivos_a_enviar = [
