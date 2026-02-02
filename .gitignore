@@ -1,0 +1,29 @@
+notepad .gitignore
+```
+
+**Pega este contenido en el .gitignore:**
+```
+# Virtual environments
+venv/
+env/
+
+# IDE
+.vscode/
+.vs/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Archivos temporales y datos
+*.csv
+*.txt
+
+# Configuración sensible (credenciales)
+config/
